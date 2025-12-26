@@ -1,0 +1,30 @@
+
+   FAIL  Tests\Feature\AuthTest
+  Γ£ô successful signΓÇª 0.50s  
+  Γ¿» signup fails wiΓÇª 0.06s  
+  Γ£ô successful logiΓÇª 0.02s  
+  Γ£ô login fails witΓÇª 0.02s  
+  Γ£ô authenticated uΓÇª 0.02s  
+  Γ£ô unauthorized acΓÇª 0.02s  
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\FeatureΓÇª   
+  Failed to find a validation error in the response for key: 'email'
+
+Response does not have JSON validation errors.
+Failed asserting that an array has the key 'email'.
+
+  at tests\Feature\AuthTest.php:46
+     42Γûò             'password' => 'password123',
+     43Γûò         ]);
+     44Γûò 
+     45Γûò         $response->assertStatus(400)
+  Γ₧£  46Γûò             ->assertJsonValidationErrors(['email']);
+     47Γûò     }
+     48Γûò 
+     49Γûò     public function test_successful_login()
+     50Γûò     {
+
+
+  Tests:    1 failed, 5 passed (17 assertions)
+  Duration: 0.83s
+
